@@ -20,4 +20,4 @@ The trend is estimated by multiple linear regression against long term monthly a
 
 Triangulation of precipitation
 ------------------------------
-
+NGCD type 1 gridded precipitation is achieved by a Triangular Irregular Network (TIN) approach, also known as Delaunay triangulation. The method is based on triangulation of both observed precipitation and the elevation at the observing stations. The difference between the triangulated elevation surface and the 1x1 km elevation model is used to adjust the triangulated precipitation surface to the correct elevation level. The method is described more in detail in Tveito et al. (2005).     
