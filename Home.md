@@ -1,7 +1,7 @@
 Bayesian Spatial interpolation
 ------------------------------
 
-The NGCD type 2 datasets are created using Bayesian spatial interpolation methods
+The NGCD type 2 datasets are created using [Bayesian spatial interpolation methods](https://github.com/metno/NGCD/wiki/Bspat)
 
 
 Residual kriging of temperature
