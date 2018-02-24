@@ -10,6 +10,12 @@ Time stamp indicates the end of the aggregation period.
 
 NGCD type 1 datasets
 --------------------
+The temperature datasets are established by a residual kriging approach.
+
+The gridded precipitation is achieved by a Triangular Irregular Network (TIN) approach, also known as Delaunay triangulation.
+
+[References](https://github.com/metno/NGCD/wiki/references)
+
 
 [References](https://github.com/metno/NGCD/wiki/references)
 
