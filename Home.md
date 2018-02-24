@@ -1,16 +1,12 @@
 NGCD includes 4 variables and each variable has been obtained using two different methods, such that for each variable the user can find a _type 1_ dataset and a _type 2_
 
-Variables:
-* **RR** (precip 06-06 UTC), corresponds to ECA&D element RR (RR3, RR5, RR6, RR7, RR8, RR9, RR10) and MET Norway RR
-* **TG** (daily T 06-06 UTC), ECA&D element TG (TG3, TG5 , TG6 ,TG7 ,TG8, TG10, TG12 , TG13 , TG14, TG15), MET Norway TAMRR
-* **TN** (daily Tmin 18-18 UTC), ECA&D element TN (TN2), MET Norway TAN
-* **TX** (daily Tmax 18-18 UTC), ECA&D element TX (TX2), MET Norway TAX 
+Variables (see also the [CASE wiki](https://github.com/metno/CASE/wiki)):
+* **RR** (precip 06-06 UTC)
+* **TG** (daily T 06-06 UTC)
+* **TN** (daily Tmin 18-18 UTC)
+* **TX** (daily Tmax 18-18 UTC)
 
-CASE time stamp indicates the end of the aggregation period (same as MET Norway, sometimes different from ECA)
-
-
-NGCD variables
---------------
+Time stamp indicates the end of the aggregation period.
 
 NGCD type 1 datasets
 --------------------
