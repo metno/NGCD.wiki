@@ -1,10 +1,10 @@
 NGCD includes 4 variables and each variable has been obtained using two different methods, such that for each variable the user can find a _type 1_ dataset and a _type 2_
 
 Variables (see also the [CASE wiki](https://github.com/metno/CASE/wiki)):
-* **RR** (precip 06-06 UTC)
-* **TG** (daily T 06-06 UTC)
-* **TN** (daily Tmin 18-18 UTC)
-* **TX** (daily Tmax 18-18 UTC)
+* **RR** (daily total precipitation 06-06 UTC)
+* **TG** (daily mean temperature 06-06 UTC)
+* **TN** (daily minimum temperature 18-18 UTC)
+* **TX** (daily maximum temperature 18-18 UTC)
 
 Time stamp indicates the end of the aggregation period.
 
