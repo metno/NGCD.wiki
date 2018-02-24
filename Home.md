@@ -1,7 +1,29 @@
-Bayesian Spatial interpolation
-------------------------------
+NGCD includes 4 variables and each variable has been obtained using two different methods, such that for each variable the user can find a _type 1_ dataset and a _type 2_
 
+Variables:
+* **RR** (precip 06-06 UTC), corresponds to ECA&D element RR (RR3, RR5, RR6, RR7, RR8, RR9, RR10) and MET Norway RR
+* **TG** (daily T 06-06 UTC), ECA&D element TG (TG3, TG5 , TG6 ,TG7 ,TG8, TG10, TG12 , TG13 , TG14, TG15), MET Norway TAMRR
+* **TN** (daily Tmin 18-18 UTC), ECA&D element TN (TN2), MET Norway TAN
+* **TX** (daily Tmax 18-18 UTC), ECA&D element TX (TX2), MET Norway TAX 
+
+CASE time stamp indicates the end of the aggregation period (same as MET Norway, sometimes different from ECA)
+
+
+NGCD variables
+--------------
+
+NGCD type 1 datasets
+--------------------
+
+
+NGCD type 2 datasets
+--------------------
 The NGCD type 2 datasets are created using [Bayesian spatial interpolation methods](https://github.com/metno/NGCD/wiki/Bspat)
+
+References:
+
+* Lussana, C., Tveito, O. E. and Uboldi, F. (2018), Three-dimensional spatial interpolation of 2 m temperature over Norway. Q.J.R. Meteorol. Soc.. doi:10.1002/qj.3208 [link](http://onlinelibrary.wiley.com/doi/10.1002/qj.3208/full)
+* Lussana, C., Saloranta, T., Skaugen, T., Magnusson, J., Tveito, O. E., and Andersen, J.: seNorge2 daily precipitation, an observational gridded dataset over Norway from 1957 to the present day, Earth Syst. Sci. Data, 10, 235-249, https://doi.org/10.5194/essd-10-235-2018, 2018. [link](https://www.earth-syst-sci-data.net/10/235/2018/essd-10-235-2018.html)
 
 
 Residual kriging of temperature
