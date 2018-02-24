@@ -8,19 +8,20 @@ Variables (see also the [CASE wiki](https://github.com/metno/CASE/wiki)):
 
 Time stamp indicates the end of the aggregation period.
 
-NGCD type 1 datasets
---------------------
+[NGCD type 1 datasets](https://github.com/metno/NGCD/wiki/type1)
+----------------------------------------------------------------
 The temperature datasets are established by a residual kriging approach.
 
 The gridded precipitation is achieved by a Triangular Irregular Network (TIN) approach, also known as Delaunay triangulation.
 
 [References](https://github.com/metno/NGCD/wiki/references)
 
+[NGCD type 2 datasets](https://github.com/metno/NGCD/wiki/Bspat)
+----------------------------------------------------------------
+The NGCD type 2 datasets are created using Bayesian spatial interpolation methods (abbreviated as _Bspat_ in the code names).
 
-[References](https://github.com/metno/NGCD/wiki/references)
+The temperature datasets are based on a two-step scale separation approach where Optimal Interpolation (OI) is used for the statistical interpolation.
 
-NGCD type 2 datasets
---------------------
-The NGCD type 2 datasets are created using [Bayesian spatial interpolation methods](https://github.com/metno/NGCD/wiki/Bspat)
+The precipitation dataset is based on a multi-scale OI over a cascade of spatial scales (decreasing sequence of length scales).
 
 [References](https://github.com/metno/NGCD/wiki/references)
