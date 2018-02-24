@@ -1,5 +1,7 @@
 * [NGCD](https://github.com/metno/NGCD/wiki/home)
 * [CASE input data](https://github.com/metno/NGCD/wiki/CASE)
+  * [data availability in time](https://github.com/metno/NGCD/wiki/CASE_time)
+  * [spatial distribution](https://github.com/metno/NGCD/wiki/CASE_space)
 * [Type1 gridded datasets](https://github.com/metno/NGCD/wiki/type1)
   * [RR](https://github.com/metno/NGCD/wiki/type1_RR)
   * [TG](https://github.com/metno/NGCD/wiki/type1_TG)
