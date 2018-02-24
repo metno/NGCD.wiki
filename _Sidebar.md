@@ -5,3 +5,4 @@
   * [TG](https://github.com/metno/NGCD/wiki/Bspat_T_TG)
   * [TN](https://github.com/metno/NGCD/wiki/Bspat_T_TN)
   * [TX](https://github.com/metno/NGCD/wiki/Bspat_T_TX)
+* [References](https://github.com/metno/NGCD/wiki/references)
