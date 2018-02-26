@@ -20,7 +20,7 @@ The program create five output files. Their formats are briefly described in thi
   * _tg_ daily average air temperature for the day _yyyy/mm/dd_ (i.e., from 0600 UTC of the previous day to 0600 UTC of _yyyy/mm/dd_) ()
   * _lat_ latitude (decimal degrees N)
   * _lon_ longitude (decimal degrees W)
-* **NGCD_RR_station_**_yyyymmdd_**.txt** Text file (separator ";") with the results at station locations. The columns are:
+* **NGCD_TG_station_**_yyyymmdd_**.txt** Text file (separator ";") with the results at station locations. The columns are:
   * _yyyy_ Year
   * _mm_ Month
   * _dd_ Day
@@ -28,8 +28,12 @@ The program create five output files. Their formats are briefly described in thi
   * _x_ Easting Coordinate in the LAEA coordinate reference system (km)
   * _y_ Northing Coordinate in the LAEA coordinate reference system (km)
   * _z_ Elevation a.m.s.l. (m)
-  * _yo_ Observed value (mm)
-  * _ya_ Analysis (i.e., predicted) value (mm)
+  * _yo_ Observed value (Celsius degree)
+  * _yb_ Pseuso-background value (Celsius degree)
+  * _ya_ Analysis (i.e., predicted) value (Celsius degree)
+  * _yav_ Leave-one-out cross-validation analysis value (Celsius degree)
+  * _yidi_ Integral Data Influence (IDI) (-)
+  * _yidiv_ Leave-one-out cross-validation IDI (-)
   * _dqc_ Data quality control flag
 * **NGCD_TG_veran_**_yyyymmdd_**.txt** Text file with the results: _analyses versus observations_, at station locations for the day _yyyymmdd_ in the format required by the [Weather forecast verification software](https://github.com/WFRT/verif). 
 * **NGCD_TG_verbg_**_yyyymmdd_**.txt** Text file with the results: _pseudo-background versus observations_, at station locations for the day _yyyymmdd_ in the format required by the [Weather forecast verification software](https://github.com/WFRT/verif)
