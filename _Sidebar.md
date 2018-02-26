@@ -8,6 +8,7 @@
   * [TN](https://github.com/metno/NGCD/wiki/type1_TN)
   * [TX](https://github.com/metno/NGCD/wiki/type1_TX)
 * [Type2 gridded datasets](https://github.com/metno/NGCD/wiki/Bspat)
+  * [Bspat directory tree](https://github.com/metno/NGCD/wiki/Bspat_dir)
   * [RR](https://github.com/metno/NGCD/wiki/Bspat_RR)
   * [TG](https://github.com/metno/NGCD/wiki/Bspat_T_TG)
   * [TN](https://github.com/metno/NGCD/wiki/Bspat_T_TN)
