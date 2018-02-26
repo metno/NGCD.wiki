@@ -1,4 +1,4 @@
-The program create three output files. The format is briefly described in this page.
+The program create three output files. Their formats are briefly described in this page.
 
 * **NGCD_RR_grid_**_yyyymmdd_**.nc** The netCDF file contains three variables:
   * _rr_ Daily total precipitation for the day _yyyy/mm/dd_ (i.e., from 0600 UTC of the previous day to 0600 UTC of _yyyy/mm/dd_)
