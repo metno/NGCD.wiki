@@ -15,4 +15,4 @@ The program create three output files. Their formats are briefly described in th
   * _yo_ Observed value (mm)
   * _ya_ Analysis (i.e., predicted) value (mm)
   * _dqc_ Data quality control flag
-* **NGCD_RR_verif_**_yyyymmdd_**.txt** Text file with the results: _analysis versus observations_ at station locations for the day _yyyymmdd_ in the format required by the [Weather forecast verification software](https://github.com/WFRT/verif)
+* **NGCD_RR_verif_**_yyyymmdd_**.txt** Text file with the results: _analyses versus observations_ at station locations for the day _yyyymmdd_ in the format required by the [Weather forecast verification software](https://github.com/WFRT/verif)
