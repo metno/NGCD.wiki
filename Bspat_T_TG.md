@@ -5,7 +5,7 @@ Run the program.
 ```
 $>./Bspat_T.R date var [options]
 ```
-where **date** specifies the analysis date (format _year.month.day_) and **var** specifies the variable that is _TG_.
+where **date** specifies the analysis date (format _year.month.day_) and **var** specifies the variable, which in this case is _TN_.
 
 For the complete list of options, type:
 ```
