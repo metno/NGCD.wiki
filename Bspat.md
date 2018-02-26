@@ -9,18 +9,3 @@ The [Figure](https://github.com/metno/NGCD/blob/master/figs/NGCD_Bspat_scheme.pn
 
 
 ![Fig01](https://github.com/metno/NGCD/blob/master/figs/NGCD_Bspat_scheme.png)
-
-[Bspat](https://github.com/metno/NGCD/tree/master/Bspat) Directory Tree
------------------------------------------------------------------------
-
-* _R_ directory contains the two main programs implementing the statistical interpolation
-  * _Bspat_RR.R_ spatial interpolation of daily total precipitation (R-code)
-  * _Bspat_T.R_ spatial interpolation of daily aggregated temperature: mean, minimum and maximum (R-code)
-* _src_ functions used by the main program that are not written in R. Note that in order to use this function within the R codes, they must be compiled with the command "R CMD SHLIB _function_name_" so to create the shared object code (_function_name.so_)
-  * _RR_ C functions called by _Bspat_RR.R_
-    * _oi_first.c_ Optimal Interpolation, preliminary elaboration 
-    * _oi_fast.c_ Optimal Interpolation 
-  * _T_ C functions called by _Bspat_T.R_
-    * _oi_first.c_ Optimal Interpolation, preliminary elaboration 
-    * _oi_fast.c_ Optimal Interpolation 
-    * _oi_xb_fast.c_ Optimal Interpolation used in the construction of the pseudo-background field
