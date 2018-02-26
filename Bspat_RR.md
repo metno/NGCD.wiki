@@ -1,9 +1,9 @@
 The program create three output files. Their formats are briefly described in this page.
 
 * **NGCD_RR_grid_**_yyyymmdd_**.nc** The netCDF file contains three variables:
-  * _rr_ Daily total precipitation for the day _yyyy/mm/dd_ (i.e., from 0600 UTC of the previous day to 0600 UTC of _yyyy/mm/dd_)
-  * _lat_ latitude
-  * _lon_ longitude
+  * _rr_ Daily total precipitation for the day _yyyy/mm/dd_ (i.e., from 0600 UTC of the previous day to 0600 UTC of _yyyy/mm/dd_) (mm)
+  * _lat_ latitude (decimal degrees N)
+  * _lon_ longitude (decimal degrees W)
 * **NGCD_RR_station_**_yyyymmdd_**.txt** Text file (separator ";") with the results at station locations. The columns are:
   * _yyyy_ Year
   * _mm_ Month
