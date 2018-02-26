@@ -1,4 +1,5 @@
 * [NGCD](https://github.com/metno/NGCD/wiki/home)
+* [Domain and Grid definitions](https://github.com/metno/NGCD/wiki/grid)
 * [CASE input data](https://github.com/metno/NGCD/wiki/CASE)
   * [data availability in time](https://github.com/metno/NGCD/wiki/CASE_time)
   * [spatial distribution](https://github.com/metno/NGCD/wiki/CASE_space)
