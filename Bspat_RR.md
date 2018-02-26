@@ -1,3 +1,19 @@
+Command line
+------------
+
+Run the program.
+```
+$>./Bspat_RR.R date [options]
+```
+where **date** specifies the analysis date (format _year.month.day_).
+
+For the complete list of options, type:
+```
+$>./Bspat_RR.R
+```
+
+Output
+------
 The program create three output files. Their formats are briefly described in this page.
 
 * **NGCD_RR_grid_**_yyyymmdd_**.nc** The netCDF file contains three variables:
