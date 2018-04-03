@@ -14,7 +14,7 @@ The temperature datasets are established by a residual kriging approach.
 
 The gridded precipitation is achieved by a Triangular Irregular Network (TIN) approach, also known as Delaunay triangulation.
 
-[References](https://github.com/metno/NGCD/wiki/references)
+A detailed description of the spatial interpolation methods in the [References](https://github.com/metno/NGCD/wiki/references)
 
 [NGCD type 2 datasets](https://github.com/metno/NGCD/wiki/Bspat)
 ----------------------------------------------------------------
@@ -24,4 +24,4 @@ The temperature datasets are based on a two-step scale separation approach where
 
 The precipitation dataset is based on a multi-scale OI over a cascade of spatial scales (decreasing sequence of length scales).
 
-[References](https://github.com/metno/NGCD/wiki/references)
+A detailed description of the spatial interpolation methods in the [References](https://github.com/metno/NGCD/wiki/references).
