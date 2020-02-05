@@ -4,5 +4,7 @@ The grid is masked outside the domain and over the sea, where no in-situ observa
 
 The coordinate reference system is the [Lambert Azimuthal Equal Area](http://spatialreference.org/ref/epsg/etrs89-etrs-laea) and the grid has a resolution of **1 km** both in the Easting and in the Northing coordinate.
 
-Examples of the domain extension and grid resolution can be seen [here](https://github.com/metno/NGCD/wiki/CASE_space)
+The NGCD spatial domain is shown in figure (geographical coordinates):
+
+![NGCD spatial domain](https://github.com/metno/NGCD/wiki/figs/ngcd_domain_small.png)
 
